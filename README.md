@@ -1,7 +1,7 @@
 # grawlix
 CLI ebook downloader
 
-Moved to https://codeberg.org/verdantislet/grawlix
+Moved to https://codeberg.org/islet/grawlix
 
 ## Supported services
 grawlix currently supports downloading from the following sources:
